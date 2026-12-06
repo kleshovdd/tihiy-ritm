@@ -1607,7 +1607,7 @@
         {
           "id": "cleansing-intro",
           "atMs": 49000,
-          "windowEndMs": 57169,
+          "windowEndMs": 57163,
           "meaning": "Три очищающих вдоха, из мыслей — в тело",
           "variants": [
             {
@@ -1626,8 +1626,8 @@
         },
         {
           "id": "cleansing-1",
-          "atMs": 57169,
-          "windowEndMs": 67182,
+          "atMs": 57163,
+          "windowEndMs": 67176,
           "meaning": "Первый очищающий вдох и полный выдох ртом",
           "variants": [
             {
@@ -1646,8 +1646,8 @@
         },
         {
           "id": "cleansing-2",
-          "atMs": 67182,
-          "windowEndMs": 76910,
+          "atMs": 67176,
+          "windowEndMs": 76904,
           "meaning": "Ещё два таких вдоха",
           "variants": [
             {
@@ -1666,8 +1666,8 @@
         },
         {
           "id": "cleansing-3",
-          "atMs": 76910,
-          "windowEndMs": 88910,
+          "atMs": 76904,
+          "windowEndMs": 88904,
           "meaning": "Последний очищающий вдох",
           "variants": [
             {
@@ -2267,7 +2267,7 @@
         {
           "id": "relax",
           "atMs": 211000,
-          "windowEndMs": 216960,
+          "windowEndMs": 214000,
           "meaning": "Расслабиться",
           "variants": [
             {
@@ -2287,7 +2287,7 @@
         {
           "id": "drift",
           "atMs": 312000,
-          "windowEndMs": 320204,
+          "windowEndMs": 320000,
           "meaning": "Разрешить себе уплывать в сон",
           "variants": [
             {
@@ -2358,8 +2358,8 @@
       ],
       "endBehavior": "quiet",
       "resumeCheckpointsMs": [
-        0, 10000, 17000, 28000, 39000, 49000, 57169, 67182, 76910, 186000, 192000, 211000, 312000,
-        370000, 396000
+        0, 10000, 17000, 28000, 39000, 49000, 57163, 67176, 76904, 186000, 192000, 312000, 370000,
+        396000
       ]
     },
     {
@@ -3116,12 +3116,12 @@
         {
           "phase": "inhale",
           "startMs": 72109,
-          "endMs": 75925,
+          "endMs": 75743,
           "label": "Два вдоха"
         },
         {
           "phase": "exhale",
-          "startMs": 75925,
+          "startMs": 75743,
           "endMs": 80000,
           "label": "Вздох"
         },
@@ -3339,7 +3339,7 @@
         {
           "id": "sigh-in-1",
           "atMs": 72109,
-          "windowEndMs": 73925,
+          "windowEndMs": 73743,
           "meaning": "Первый вдох",
           "variants": [
             {
@@ -3358,8 +3358,8 @@
         },
         {
           "id": "sigh-up-1",
-          "atMs": 73925,
-          "windowEndMs": 79764,
+          "atMs": 73743,
+          "windowEndMs": 79582,
           "meaning": "Довдох и выдох-вздох",
           "variants": [
             {
@@ -3630,7 +3630,7 @@
       ],
       "endBehavior": "daytime",
       "resumeCheckpointsMs": [
-        0, 9000, 14127, 21000, 27000, 40000, 52000, 57000, 64000, 73925, 84000, 91000, 96000,
+        0, 9000, 14127, 21000, 27000, 40000, 52000, 57000, 64000, 73743, 84000, 91000, 96000,
         104000, 114000, 128000, 148000, 190000, 236000, 300000
       ]
     },
@@ -4031,312 +4031,318 @@
         {
           "phase": "hold-after-inhale",
           "startMs": 186039,
-          "endMs": 194722,
+          "endMs": 193819,
           "label": "Задержка"
         },
         {
           "phase": "exhale",
-          "startMs": 194722,
-          "endMs": 197616,
+          "startMs": 193819,
+          "endMs": 196713,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 203616,
-          "endMs": 204778,
+          "startMs": 202713,
+          "endMs": 203875,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 204778,
-          "endMs": 205941,
+          "startMs": 203875,
+          "endMs": 205038,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 205941,
-          "endMs": 207103,
+          "startMs": 205038,
+          "endMs": 206200,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 207103,
-          "endMs": 208266,
+          "startMs": 206200,
+          "endMs": 207363,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 208266,
-          "endMs": 209428,
+          "startMs": 207363,
+          "endMs": 208525,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 209428,
-          "endMs": 210591,
+          "startMs": 208525,
+          "endMs": 209688,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 210591,
-          "endMs": 211754,
+          "startMs": 209688,
+          "endMs": 210851,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 211754,
-          "endMs": 212916,
+          "startMs": 210851,
+          "endMs": 212013,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 212916,
-          "endMs": 214078,
+          "startMs": 212013,
+          "endMs": 213175,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 214078,
-          "endMs": 215241,
+          "startMs": 213175,
+          "endMs": 214338,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 215241,
-          "endMs": 216404,
+          "startMs": 214338,
+          "endMs": 215501,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 216404,
-          "endMs": 217566,
+          "startMs": 215501,
+          "endMs": 216663,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 217566,
-          "endMs": 218728,
+          "startMs": 216663,
+          "endMs": 217825,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 218728,
-          "endMs": 219891,
+          "startMs": 217825,
+          "endMs": 218988,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 219891,
-          "endMs": 221054,
+          "startMs": 218988,
+          "endMs": 220151,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 221054,
-          "endMs": 222216,
+          "startMs": 220151,
+          "endMs": 221313,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 222216,
-          "endMs": 223378,
+          "startMs": 221313,
+          "endMs": 222475,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 223378,
-          "endMs": 224541,
+          "startMs": 222475,
+          "endMs": 223638,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 224541,
-          "endMs": 225704,
+          "startMs": 223638,
+          "endMs": 224801,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 225704,
-          "endMs": 226866,
+          "startMs": 224801,
+          "endMs": 225963,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 226866,
-          "endMs": 228028,
+          "startMs": 225963,
+          "endMs": 227125,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 228028,
-          "endMs": 229191,
+          "startMs": 227125,
+          "endMs": 228288,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 229191,
-          "endMs": 230353,
+          "startMs": 228288,
+          "endMs": 229450,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 230353,
-          "endMs": 231516,
+          "startMs": 229450,
+          "endMs": 230613,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 231516,
-          "endMs": 232678,
+          "startMs": 230613,
+          "endMs": 231775,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 232678,
-          "endMs": 233841,
+          "startMs": 231775,
+          "endMs": 232938,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 233841,
-          "endMs": 235004,
+          "startMs": 232938,
+          "endMs": 234101,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 235004,
-          "endMs": 236166,
+          "startMs": 234101,
+          "endMs": 235263,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 236166,
-          "endMs": 237328,
+          "startMs": 235263,
+          "endMs": 236425,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 237328,
-          "endMs": 238491,
+          "startMs": 236425,
+          "endMs": 237588,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 238491,
-          "endMs": 239654,
+          "startMs": 237588,
+          "endMs": 238751,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 239654,
-          "endMs": 240816,
+          "startMs": 238751,
+          "endMs": 239913,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 240816,
-          "endMs": 241978,
+          "startMs": 239913,
+          "endMs": 241075,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 241978,
-          "endMs": 243141,
+          "startMs": 241075,
+          "endMs": 242238,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 243141,
-          "endMs": 244304,
+          "startMs": 242238,
+          "endMs": 243401,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 244304,
-          "endMs": 245466,
+          "startMs": 243401,
+          "endMs": 244563,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 245466,
-          "endMs": 246628,
+          "startMs": 244563,
+          "endMs": 245725,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 246628,
-          "endMs": 247791,
+          "startMs": 245725,
+          "endMs": 246888,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 247791,
-          "endMs": 248954,
+          "startMs": 246888,
+          "endMs": 248051,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 248954,
-          "endMs": 250116,
+          "startMs": 248051,
+          "endMs": 249213,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 250116,
-          "endMs": 251278,
+          "startMs": 249213,
+          "endMs": 250375,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 251278,
-          "endMs": 252441,
+          "startMs": 250375,
+          "endMs": 251538,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 252441,
-          "endMs": 253603,
+          "startMs": 251538,
+          "endMs": 252700,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 253603,
-          "endMs": 254766,
+          "startMs": 252700,
+          "endMs": 253863,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 254766,
-          "endMs": 255928,
+          "startMs": 253863,
+          "endMs": 255025,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 255928,
-          "endMs": 257091,
+          "startMs": 255025,
+          "endMs": 256188,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 257091,
-          "endMs": 258254,
+          "startMs": 256188,
+          "endMs": 257351,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 258254,
-          "endMs": 259416,
+          "startMs": 257351,
+          "endMs": 258513,
           "label": "Выдох"
         },
         {
           "phase": "inhale",
-          "startMs": 259416,
-          "endMs": 260579,
+          "startMs": 258513,
+          "endMs": 259676,
+          "label": "Вдох"
+        },
+        {
+          "phase": "inhale",
+          "startMs": 259676,
+          "endMs": 260288,
           "label": "Вдох"
         },
         {
           "phase": "exhale",
-          "startMs": 260579,
+          "startMs": 260288,
           "endMs": 261450,
           "label": "Выдох"
         },
@@ -4710,7 +4716,7 @@
         {
           "id": "relax-jaw",
           "atMs": 161000,
-          "windowEndMs": 164929,
+          "windowEndMs": 163533,
           "meaning": "Расслабить челюсть",
           "variants": [
             {
@@ -4729,8 +4735,8 @@
         },
         {
           "id": "relax-tongue",
-          "atMs": 164929,
-          "windowEndMs": 168163,
+          "atMs": 164000,
+          "windowEndMs": 167234,
           "meaning": "Расслабить язык",
           "variants": [
             {
@@ -4749,8 +4755,8 @@
         },
         {
           "id": "relax-wrists",
-          "atMs": 168163,
-          "windowEndMs": 176163,
+          "atMs": 167234,
+          "windowEndMs": 175234,
           "meaning": "Расслабить запястья и плечи",
           "variants": [
             {
@@ -4790,7 +4796,7 @@
         {
           "id": "squeeze",
           "atMs": 184039,
-          "windowEndMs": 191799,
+          "windowEndMs": 190896,
           "meaning": "Добрать воздух, подтянуть живот, внимание между бровями",
           "variants": [
             {
@@ -4809,8 +4815,8 @@
         },
         {
           "id": "count-190-0",
-          "atMs": 191799,
-          "windowEndMs": 192674,
+          "atMs": 190896,
+          "windowEndMs": 191771,
           "meaning": "Счёт на такт",
           "variants": [
             {
@@ -4821,8 +4827,8 @@
         },
         {
           "id": "count-190-1",
-          "atMs": 192674,
-          "windowEndMs": 193570,
+          "atMs": 191771,
+          "windowEndMs": 192667,
           "meaning": "Счёт на такт",
           "variants": [
             {
@@ -4833,8 +4839,8 @@
         },
         {
           "id": "count-190-2",
-          "atMs": 193570,
-          "windowEndMs": 194722,
+          "atMs": 192667,
+          "windowEndMs": 193819,
           "meaning": "Счёт на такт",
           "variants": [
             {
@@ -4845,8 +4851,8 @@
         },
         {
           "id": "let-go-1",
-          "atMs": 194722,
-          "windowEndMs": 197616,
+          "atMs": 193819,
+          "windowEndMs": 196713,
           "meaning": "Отпустить",
           "variants": [
             {
@@ -4865,8 +4871,8 @@
         },
         {
           "id": "round-2",
-          "atMs": 197616,
-          "windowEndMs": 203616,
+          "atMs": 196713,
+          "windowEndMs": 202713,
           "meaning": "Второй раунд: сорок кругов",
           "variants": [
             {
@@ -5097,7 +5103,7 @@
       ],
       "endBehavior": "daytime",
       "resumeCheckpointsMs": [
-        0, 4000, 19000, 32000, 43000, 54000, 137000, 145000, 168163, 178000, 184039, 197616, 259000,
+        0, 4000, 19000, 32000, 43000, 54000, 137000, 145000, 167234, 178000, 184039, 196713, 259000,
         268000, 287000, 294000, 308000, 339000, 367000, 383000, 409000, 462000
       ]
     }
