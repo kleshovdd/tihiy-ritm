@@ -1281,7 +1281,7 @@
           "phase": "exhale",
           "startMs": 105000,
           "endMs": 113000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1299,7 +1299,7 @@
           "phase": "exhale",
           "startMs": 124000,
           "endMs": 132000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1317,7 +1317,7 @@
           "phase": "exhale",
           "startMs": 143000,
           "endMs": 151000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1335,7 +1335,7 @@
           "phase": "exhale",
           "startMs": 162000,
           "endMs": 170000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1353,7 +1353,7 @@
           "phase": "exhale",
           "startMs": 181000,
           "endMs": 189000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1371,7 +1371,7 @@
           "phase": "exhale",
           "startMs": 200000,
           "endMs": 208000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1389,7 +1389,7 @@
           "phase": "exhale",
           "startMs": 219000,
           "endMs": 227000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1407,7 +1407,7 @@
           "phase": "exhale",
           "startMs": 238000,
           "endMs": 246000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1425,7 +1425,7 @@
           "phase": "exhale",
           "startMs": 257000,
           "endMs": 265000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1443,7 +1443,7 @@
           "phase": "exhale",
           "startMs": 276000,
           "endMs": 284000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1461,7 +1461,7 @@
           "phase": "exhale",
           "startMs": 295000,
           "endMs": 303000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1479,7 +1479,7 @@
           "phase": "exhale",
           "startMs": 314000,
           "endMs": 322000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1497,7 +1497,7 @@
           "phase": "exhale",
           "startMs": 333000,
           "endMs": 341000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -1515,7 +1515,7 @@
           "phase": "exhale",
           "startMs": 352000,
           "endMs": 360000,
-          "label": "Выдох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "free",
@@ -3123,7 +3123,7 @@
           "phase": "exhale",
           "startMs": 75743,
           "endMs": 80000,
-          "label": "Вздох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -3135,7 +3135,7 @@
           "phase": "exhale",
           "startMs": 86000,
           "endMs": 91000,
-          "label": "Вздох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "inhale",
@@ -3147,7 +3147,7 @@
           "phase": "exhale",
           "startMs": 98000,
           "endMs": 104000,
-          "label": "Вздох"
+          "label": "Выдох ртом"
         },
         {
           "phase": "free",
